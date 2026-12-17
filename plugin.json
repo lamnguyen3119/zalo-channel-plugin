@@ -1,0 +1,25 @@
+{
+  "id": "zalo-channel",
+  "name": "zalo-channel",
+  "type": "app",
+  "version": "2.2.0",
+  "qwenpaw_version": {
+    "min": "2.0.0",
+    "max": "2.99.99"
+  },
+  "description": "Zalo channel plugin for QwenPaw with auto-reconnect, group monitoring & rate limiting",
+  "author": "lamnguyen3119",
+  "repository": "https://github.com/lamnguyen3119/zalo-channel-plugin",
+  "homepage": "https://github.com/lamnguyen3119/zalo-channel-plugin#readme",
+  "documentation": "https://github.com/lamnguyen3119/zalo-channel-plugin#readme",
+  "entry": {
+    "backend": "zalo_plugin.py"
+  },
+  "channels": ["zalo"],
+  "dependencies": ["aiohttp", "fastapi"],
+  "meta": {
+    "icon": "💬",
+    "category": "messaging",
+    "tags": ["zalo", "vietnam", "chat", "messaging", "webhook"]
+  }
+}
