@@ -8,7 +8,7 @@
 
 Kết nối QwenPaw với **Zalo** thông qua Zalo Bot Creator API. Hỗ trợ webhook & polling, tự động reconnect, giám sát nhóm, rate limiting, và hiển thị typing indicator.
 
-> **Tác giả:** [lamnguyen3119](https://github.com/lamnguyen3119) &nbsp;|&nbsp; **Phiên bản:** 2.2.0 &nbsp;|&nbsp; **QwenPaw:** ≥ 2.0.0
+> **Tác giả:** [lamnguyen3119](https://github.com/lamnguyen3119) &nbsp;|&nbsp; **Phiên bản:** 2.3.1 &nbsp;|&nbsp; **QwenPaw:** ≥ 2.3.0
 
 ---
 
@@ -145,7 +145,7 @@ MIT License
 
 Connect QwenPaw to **Zalo** via the Zalo Bot Creator API. Supports webhook & polling, auto-reconnect, group monitoring, rate limiting, and typing indicators.
 
-> **Author:** [lamnguyen3119](https://github.com/lamnguyen3119) &nbsp;|&nbsp; **Version:** 2.2.0 &nbsp;|&nbsp; **QwenPaw:** ≥ 2.0.0
+> **Author:** [lamnguyen3119](https://github.com/lamnguyen3119) &nbsp;|&nbsp; **Version:** 2.3.1 &nbsp;|&nbsp; **QwenPaw:** ≥ 2.3.0
 
 ---
 
@@ -282,7 +282,7 @@ MIT License
 
 通过 Zalo Bot Creator API 将 QwenPaw 连接到 **Zalo**。支持 Webhook 和轮询模式、自动重连、群组监控、速率限制和输入状态指示器。
 
-> **作者:** [lamnguyen3119](https://github.com/lamnguyen3119) &nbsp;|&nbsp; **版本:** 2.2.0 &nbsp;|&nbsp; **QwenPaw:** ≥ 2.0.0
+> **作者:** [lamnguyen3119](https://github.com/lamnguyen3119) &nbsp;|&nbsp; **版本:** 2.3.1 &nbsp;|&nbsp; **QwenPaw:** ≥ 2.3.0
 
 ---
 
